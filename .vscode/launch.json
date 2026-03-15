@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "GetShortestPath",
+      "request": "launch",
+      "mainClass": "Strings.GetShortestPath",
+      "projectName": "LEETCODE PROBLEMS_8509448a"
+    },
+    {
+      "type": "java",
+      "name": "LeftRotateByK",
+      "request": "launch",
+      "mainClass": "ARRAYS.LeftRotateByK",
+      "projectName": "LEETCODE PROBLEMS_8509448a"
+    },
+    {
+      "type": "java",
+      "name": "FindNumbers",
+      "request": "launch",
+      "mainClass": "ARRAYS.FindNumbers",
+      "projectName": "LEETCODE PROBLEMS_8509448a"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/mayan/Documents/Mypractice/LEETCODE PROBLEMS",
+      "program": "c:/Users/mayan/Documents/Mypractice/LEETCODE PROBLEMS/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
